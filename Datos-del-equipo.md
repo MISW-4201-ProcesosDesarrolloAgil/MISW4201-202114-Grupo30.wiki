@@ -1,4 +1,4 @@
-## Datos del equipo
+
 | Integrante | Correo | Rol |
 | ------ | ------ | ------ |
 | Hector Varon | h.varon@uniandes.edu.co | Representate PO |
