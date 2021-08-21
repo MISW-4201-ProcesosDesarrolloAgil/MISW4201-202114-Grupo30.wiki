@@ -1,4 +1,4 @@
-## Datos de equipo
+## Datos del equipo
 | Integrante | Correo | Rol |
 | ------ | ------ | ------ |
 | Rafael Matiz | r.matiz@uniandes.edu.co | |  
