@@ -1,16 +1,23 @@
-
+1. Conformacion de equipo
 * [Equipo][equipo]
 * [Acuerdos del equipo][acuerdos_equipo]
 
 ***
 
-* [Historias de usuario][HU]
+2. Fase de inicio
+* [Historias de usuario][mapa_hu]
+* [Jira][jira]
 
 ***
+***
 
-...
 
 [equipo]: https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo30/wiki/Datos-del-equipo
 [acuerdos_equipo]: https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo30/wiki/Acuerdos-del-equipo
+[mapa_hu]: 
+[jira]: https://procesos-agiles-test.atlassian.net/jira/software/projects/IG3
 
-[usermanual]: https://github.com/myproject/wiki/User-manual
+
+### Notas
+[backlog]: https://procesos-agiles-test.atlassian.net/jira/software/projects/IG3/boards/21/backlog
+[board]: https://procesos-agiles-test.atlassian.net/jira/software/projects/IG3/boards/21
