@@ -33,4 +33,4 @@ Seguimiento y Control
 [acuerdos_equipo]: https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo30/wiki/Acuerdos-del-equipo
 [mapa_hu]: https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo30/wiki/Historias-de-Usuario
 [backlog]: https://procesos-agiles-test.atlassian.net/jira/software/projects/IG3/boards/21
-[diagramas]: https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo30/wiki/Dise%C3%B1o-de-arquitectura
+[diagramas]: https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo30/wiki/Diagramas-de-arquitectura
