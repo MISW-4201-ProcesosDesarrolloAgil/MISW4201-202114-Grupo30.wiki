@@ -16,6 +16,9 @@ Así mismo, se busca presentar la interfaz Web de la aplicación de una manera q
 ## Requerimientos
 Para ver el detalle de los requerimientos visitar: https://procesos-agiles-test.atlassian.net/jira/software/projects/IG3/boards/21/backlog 
 
+## Planificacion
+Para ver el detalle de la planificación visitar: [Purpose](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo30/wiki/Historias-de-Usuario#mapa-de-historias-de-usuario) 
+
 ## Control de cambios
 | ID | C1 |
 |---|---|
