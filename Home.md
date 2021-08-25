@@ -2,7 +2,7 @@
 Proyecto: Ionic 2.0 - Grupo: 30
 | Integrantes | Nombre | Correo | Rol |
 | ------ | ------ | ------ | ------ |
-| | Hector Varon | h.varon@uniandes.edu.co | Representate PO |
+| | Hector Varon | h.varon@uniandes.edu.co | Representante PO |
 | | Clayderman Rojas | cj.rojasj1@uniandes.edu.co | Scrum Master |
 | | Jhina Rivera| jm.riveraa@uniandes.edu.co | Ingeniero de software |  
 | | Rafael Matiz | r.matiz@uniandes.edu.co | Ingeniero de software |
@@ -16,12 +16,12 @@ Así mismo, se busca presentar la interfaz Web de la aplicación de una manera q
 ## Requerimientos
 Para ver el detalle de los requerimientos visitar: [Backlog](https://procesos-agiles-test.atlassian.net/jira/software/projects/IG3/boards/21/backlog)
 
-## Planificacion
-Para ver el detalle de la planificación visitar: [Planificacion](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo30/wiki/Historias-de-Usuario#mapa-de-historias-de-usuario) 
+## Planificación
+Para ver el detalle de la planificación visitar: [Planificación](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo30/wiki/Historias-de-Usuario#mapa-de-historias-de-usuario) 
 
 ## Control de cambios
 | ID | C1 |
 |---|---|
-| Tipo | Primera version de diagramas |
+| Tipo | Primera versión de diagramas |
 | Cambio | Se definen los diferentes diagramas |
 | Impacto | Definición de arquitectura |
