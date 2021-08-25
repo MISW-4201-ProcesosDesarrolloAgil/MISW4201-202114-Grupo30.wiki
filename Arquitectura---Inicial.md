@@ -1,7 +1,11 @@
 * Vista de contexto
 ![image](https://user-images.githubusercontent.com/51786163/130726175-20fff9a7-d4d0-4bcb-928f-9fbd5dc446b7.png)
 
-* Vista funcional 
+* Vista funcional
+
+
+
+
 * Vista de información
 ![image](https://user-images.githubusercontent.com/51786163/130726244-c5e2a928-ae52-4bd3-b5cd-a15ad806fe5b.png)
 
