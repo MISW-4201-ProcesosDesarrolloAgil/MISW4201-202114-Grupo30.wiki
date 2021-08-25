@@ -1,4 +1,4 @@
-## * Arquitectura - Inicial
+## Arquitectura - Inicial
 * Vista de contexto
 ![image](https://user-images.githubusercontent.com/51786163/130726175-20fff9a7-d4d0-4bcb-928f-9fbd5dc446b7.png)
 
@@ -14,6 +14,6 @@
 ![image](https://user-images.githubusercontent.com/51786163/130726285-1c73906f-e730-4a0c-be37-50af9f4efc71.png)
  
 
-## * Arquitectura - Sprint 1
-## * Arquitectura - Sprint 2
-## * Arquitectura - Sprint 3
+## Arquitectura - Sprint 1
+## Arquitectura - Sprint 2
+## Arquitectura - Sprint 3
