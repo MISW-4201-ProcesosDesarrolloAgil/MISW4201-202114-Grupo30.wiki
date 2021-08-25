@@ -14,10 +14,10 @@ El propósito de esta herramienta es ofrecer a los melómanos, coleccionistas y 
 Así mismo, se busca presentar la interfaz Web de la aplicación de una manera que pueda ser amigable y de un diseño gráfico cautivador que además permita funcionalidades para que los usuarios puedan interactuar compartiendo música, evaluando las colecciones musicales y notificaciones. 
 
 ## Requerimientos
-Para ver el detalle de los requerimientos visitar: https://procesos-agiles-test.atlassian.net/jira/software/projects/IG3/boards/21/backlog 
+Para ver el detalle de los requerimientos visitar: [Backlog](https://procesos-agiles-test.atlassian.net/jira/software/projects/IG3/boards/21/backlog)
 
 ## Planificacion
-Para ver el detalle de la planificación visitar: [Purpose](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo30/wiki/Historias-de-Usuario#mapa-de-historias-de-usuario) 
+Para ver el detalle de la planificación visitar: [Planificacion](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo30/wiki/Historias-de-Usuario#mapa-de-historias-de-usuario) 
 
 ## Control de cambios
 | ID | C1 |
