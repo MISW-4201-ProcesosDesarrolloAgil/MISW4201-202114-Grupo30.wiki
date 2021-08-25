@@ -1,4 +1,11 @@
 ## Información del equipo de desarrollo
+Proyecto: Ionic 2.0 - Grupo: 30
+| Integrantes | Nombre | Correo | Rol |
+| ------ | ------ | ------ | ------ |
+| | Hector Varon | h.varon@uniandes.edu.co | Representate PO |
+| | Clayderman Rojas | cj.rojasj1@uniandes.edu.co | Scrum Master |
+| | Jhina Rivera| jm.riveraa@uniandes.edu.co | Ingeniero de software |  
+| | Rafael Matiz | r.matiz@uniandes.edu.co | Ingeniero de software |  
 
 ## Contexto
 El propósito de esta herramienta es ofrecer a los melómanos, coleccionistas y personas con grandes volúmenes de música recolectada, la posibilidad de almacenar en línea la información de su colección musical, y tener un espacio para buscar y ubicar las canciones y álbumes que quiere escuchar de su colección de manera más fácil.
@@ -8,3 +15,8 @@ Así mismo, se busca presentar la interfaz Web de la aplicación de una manera q
 Para ver el detalle de los requerimientos visitar: https://procesos-agiles-test.atlassian.net/jira/software/projects/IG3/boards/21/backlog 
 
 ## Control de cambios
+| ID | C1 |
+|---|---|
+| Tipo | Primera version de diagramas |
+| Cambio | Se definen los diferentes diagramas |
+| Impacto | Definición de arquitectura |
