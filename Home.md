@@ -25,3 +25,4 @@ Para ver el detalle de la planificación visitar: [Planificación](https://githu
 | Tipo | Primera versión de diagramas |
 | Cambio | Se definen los diferentes diagramas |
 | Impacto | Definición de arquitectura |
+| Decisión | Es necesario tener claro que se va a construir antes de empezar el proyecto |
