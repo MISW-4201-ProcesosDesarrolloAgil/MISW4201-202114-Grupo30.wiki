@@ -5,7 +5,8 @@ Proyecto: Ionic 2.0 - Grupo: 30
 | | Hector Varon | h.varon@uniandes.edu.co | Representate PO |
 | | Clayderman Rojas | cj.rojasj1@uniandes.edu.co | Scrum Master |
 | | Jhina Rivera| jm.riveraa@uniandes.edu.co | Ingeniero de software |  
-| | Rafael Matiz | r.matiz@uniandes.edu.co | Ingeniero de software |  
+| | Rafael Matiz | r.matiz@uniandes.edu.co | Ingeniero de software |
+Para ver los acuerdos del equipo ir a: https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo30/wiki/Acuerdos-del-equipo
 
 ## Contexto
 El propósito de esta herramienta es ofrecer a los melómanos, coleccionistas y personas con grandes volúmenes de música recolectada, la posibilidad de almacenar en línea la información de su colección musical, y tener un espacio para buscar y ubicar las canciones y álbumes que quiere escuchar de su colección de manera más fácil.
