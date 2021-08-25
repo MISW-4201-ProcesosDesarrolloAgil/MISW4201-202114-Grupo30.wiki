@@ -3,6 +3,7 @@
 ![image](https://user-images.githubusercontent.com/51786163/130726175-20fff9a7-d4d0-4bcb-928f-9fbd5dc446b7.png)
 
 * Vista funcional
+
 ![image](https://user-images.githubusercontent.com/51786163/130876278-ea4bb3c5-9966-4255-b8bd-1e4f9c959e9e.png)
 
 
