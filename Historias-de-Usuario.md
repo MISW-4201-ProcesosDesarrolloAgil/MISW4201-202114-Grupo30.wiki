@@ -1,6 +1,7 @@
 ## Mapa de Historias de usuario 
 
 ![image](https://user-images.githubusercontent.com/51786163/131065932-d4a8a600-ef04-469f-9789-3bc7f6402583.png)
+
 Para ver el mapa en Miro ir a: [Miro](https://miro.com/app/board/o9J_l1C9_2E=/)
 
 ## Backlog
