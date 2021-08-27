@@ -1,10 +1,10 @@
 ## Mapa de Historias de usuario 
 
-![image](https://user-images.githubusercontent.com/51786163/130332052-c84fb9c0-3432-4060-92e5-67b5b273fc82.png)
-Para ver el mapa en Miro ir a: https://miro.com/app/board/o9J_l1C9_2E=/
+![image](https://user-images.githubusercontent.com/51786163/131065932-d4a8a600-ef04-469f-9789-3bc7f6402583.png)
+Para ver el mapa en Miro ir a: [Miro](https://miro.com/app/board/o9J_l1C9_2E=/)
 
 ## Backlog
-Para ver el backlog priorizado ir a: https://procesos-agiles-test.atlassian.net/jira/software/projects/IG3/boards/21/backlog
+Para ver el backlog priorizado ir a: [Jira](https://procesos-agiles-test.atlassian.net/jira/software/projects/IG3/boards/21/backlog)
 
 ## Velocidad del equipo
 Para ver el calculo de la velocidad del equipo ir a: [Excel](https://uniandes.sharepoint.com/:x:/s/DesarrolloAgil-G30/EZkA03yRubhHjfhyR5zKGGMBP7E6cO4r1c7JRhoe92G7vw?e=1liImc)
