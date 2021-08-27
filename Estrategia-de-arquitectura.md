@@ -15,6 +15,7 @@
 
 ![image](https://user-images.githubusercontent.com/51786163/130726285-1c73906f-e730-4a0c-be37-50af9f4efc71.png)
 
+Para ver el documento completo ir a: https://uniandes.sharepoint.com/:w:/r/sites/DesarrolloAgil-G30/Documentos%20compartidos/General/Proyecto/Documento-de-Arquitectura.docx?d=w68156bd4f6064302a124ea42e5204ae7&csf=1&web=1&e=JvUn6N
 
 ***
 
