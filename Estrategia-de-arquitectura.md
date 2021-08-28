@@ -5,11 +5,11 @@
 
 * Vista funcional
 
-![image](https://user-images.githubusercontent.com/51786163/130876278-ea4bb3c5-9966-4255-b8bd-1e4f9c959e9e.png)
+![image](https://user-images.githubusercontent.com/51786163/131229888-f873b7d3-57a5-4ffa-9655-9857b9532cbf.png)
 
 * Vista de información
 
-![image](https://user-images.githubusercontent.com/51786163/130726244-c5e2a928-ae52-4bd3-b5cd-a15ad806fe5b.png)
+![image](https://user-images.githubusercontent.com/51786163/131229878-b5fc53a7-4f39-4d91-b56e-08d63bba7b5a.png)
 
 * Vista de despliegue
 
