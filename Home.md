@@ -19,8 +19,6 @@ Para ver el detalle de los requerimientos visitar: [Backlog](https://procesos-ag
 ## Planificación
 Para ver el detalle de la planificación visitar: [Planificación](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo30/wiki/Historias-de-Usuario#mapa-de-historias-de-usuario) 
 
-## Riesgos
-Para ver el detalle de la matriz de riesgos visitar: [Riesgos](https://uniandes.sharepoint.com/:x:/s/DesarrolloAgil-G30/EW2Q6mwfT9FAqJ7ZRcR6MaYBxVVSLZWJX3DYn--YUtIeVw?e=ChDFoQ) 
 
 ## Control de cambios
 | ID | C1 |
