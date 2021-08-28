@@ -15,6 +15,10 @@
 
 ![image](https://user-images.githubusercontent.com/51786163/130726285-1c73906f-e730-4a0c-be37-50af9f4efc71.png)
 
+* Diagrama de flujo de interfaces gráficas de usuario
+
+![image](https://user-images.githubusercontent.com/78881056/131232786-8306cdf4-fdb7-47d7-ba18-128c86c977bf.png)
+
 Para ver el documento completo ir a: [Word](https://uniandes.sharepoint.com/:w:/r/sites/DesarrolloAgil-G30/Documentos%20compartidos/General/Proyecto/Documento-de-Arquitectura.docx?d=w68156bd4f6064302a124ea42e5204ae7&csf=1&web=1&e=JvUn6N)
 
 ***
