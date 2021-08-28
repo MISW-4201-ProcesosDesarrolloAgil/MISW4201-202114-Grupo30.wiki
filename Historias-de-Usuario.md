@@ -1,6 +1,6 @@
 ## Mapa de Historias de usuario 
 
-![image](https://user-images.githubusercontent.com/51786163/131065932-d4a8a600-ef04-469f-9789-3bc7f6402583.png)
+![image](https://user-images.githubusercontent.com/51786163/131230652-06e9b390-5e40-4372-994e-a2975c572bf4.png)
 
 Para ver el mapa en Miro ir a: [Miro](https://miro.com/app/board/o9J_l1C9_2E=/)
 
