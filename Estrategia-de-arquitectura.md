@@ -1,7 +1,7 @@
 ## Arquitectura - Inicial
 * Vista de contexto
 
-![image](https://user-images.githubusercontent.com/51786163/130726175-20fff9a7-d4d0-4bcb-928f-9fbd5dc446b7.png)
+![image](https://user-images.githubusercontent.com/51786163/131230078-c0003ec2-1f82-4c24-9c64-b0d6ae444859.png)
 
 * Vista funcional
 
