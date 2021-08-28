@@ -32,7 +32,7 @@ A continuación se presenta el flujo de trabajo GitFlow para el desarrollo del p
 |----------|------------|---------------|---------------| 
 | Clonar a repositorio local | Todos los integrantes | Inicio del proyecto | Repositorio local |
 | Pull | Todos los integrantes | Al comenzar el desarrollo de un cambio o nueva funcionalidad | Repositorio local |
-| Crear rama develop | Clayderman Rojas | Al iniciar este flujo de trabajo GitFlow | Repositorio remoto |
+| Crear rama develop | Rafael Matiz | Al iniciar este flujo de trabajo GitFlow | Repositorio remoto |
 | Crear rama feature | Todos los integrantes | Al iniciar la implementación de una nueva historia de usuario derivada de la rama develop | Repositorio local |
 | Crear rama release | Clayderman Rojas | Al finalizar la implementación del grupo de historias de usuario de la semana. Se deriva de la rama develop | Repositorio remoto |
 | Commit | Todos los integrantes | Al implementar una sección de código debidamente probado de tal manera que siga su funcionamiento correctamente.  | Repositorio local |
