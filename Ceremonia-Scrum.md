@@ -10,3 +10,10 @@
 
 ### Sprint 1
 
+[Retrospectiva parte 1](https://youtu.be/GlwWruwObg4)
+
+[Retrospectiva parte 2](https://youtu.be/sslclL5OEzo)
+
+[Presentación retrospectiva](https://uniandes.sharepoint.com/:p:/r/sites/DesarrolloAgil-G30/_layouts/15/Doc.aspx?sourcedoc=%7B0C8B37C2-1FF0-4281-8708-F25FC057E3A0%7D&file=Retrospectiva%20sprint%201.pptx&action=edit&mobileredirect=true&wdhostclicktime=1631487728852)
+
+
