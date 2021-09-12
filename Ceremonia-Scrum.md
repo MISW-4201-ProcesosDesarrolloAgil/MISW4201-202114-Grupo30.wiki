@@ -6,6 +6,10 @@
 
 [Daily meeting 2](https://youtu.be/YFCauzkpA2o)
 
+[Daily meeting 3]()
+
+[Daily meeting 4]()
+
 ## Retrospectivas
 
 ### Sprint 1
