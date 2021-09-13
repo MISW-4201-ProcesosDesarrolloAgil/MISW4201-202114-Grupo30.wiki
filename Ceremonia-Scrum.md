@@ -6,7 +6,7 @@
 
 [Daily meeting 2](https://youtu.be/YFCauzkpA2o)
 
-[Daily meeting 3]()
+[Daily meeting 3](https://uniandes-my.sharepoint.com/:v:/g/personal/cj_rojasj1_uniandes_edu_co/ES8bxwWOOTREveqdBgJDLF8BHdXcTcutrRQqk9FND-6W_A)
 
 [Daily meeting 4]()
 
