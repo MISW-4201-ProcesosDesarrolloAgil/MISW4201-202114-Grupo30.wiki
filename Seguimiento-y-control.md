@@ -8,7 +8,7 @@
 
 [Daily meeting 3](https://uniandes-my.sharepoint.com/:v:/g/personal/cj_rojasj1_uniandes_edu_co/ES8bxwWOOTREveqdBgJDLF8BHdXcTcutrRQqk9FND-6W_A)
 
-[Daily meeting 4]()
+[Daily meeting 4](https://uniandes-my.sharepoint.com/:v:/g/personal/cj_rojasj1_uniandes_edu_co/ES8bxwWOOTREveqdBgJDLF8BHdXcTcutrRQqk9FND-6W_A)
 
 ## Retrospectivas
 
