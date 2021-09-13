@@ -27,7 +27,10 @@ Para ver el mapa en Miro ir a: [Miro](https://miro.com/app/board/o9J_l1C9_2E=/)
 Para ver el detalle de los requerimientos visitar: [Backlog](https://procesos-agiles-test.atlassian.net/jira/software/projects/IG3/boards/21/backlog)
 
 ## Planificación
-Para ver el detalle de la planificación visitar: [Planificación](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo30/wiki/Historias-de-Usuario#mapa-de-historias-de-usuario) 
+Para ver el detalle de la planificación visitar: [Planificación](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo30/wiki/Historias-de-Usuario#mapa-de-historias-de-usuario)
+
+## Matriz de riesgos
+Para ver el detalle de la matriz de riesgos visitar: [Riesgos](https://uniandes.sharepoint.com/:x:/s/DesarrolloAgil-G30/EW2Q6mwfT9FAqJ7ZRcR6MaYBxVVSLZWJX3DYn--YUtIeVw?e=ChDFoQ)  
 
 
 ## Control de cambios
