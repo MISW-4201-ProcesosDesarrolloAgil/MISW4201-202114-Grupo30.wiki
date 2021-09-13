@@ -26,4 +26,10 @@
 
 [Presentación demostración del producto](https://uniandes.sharepoint.com/:p:/s/DesarrolloAgil-G30/Ee2UZMIu_01OvUU0_Pny9aoB4DtwVWpUvSDylRB0rK-q4w?e=isfzYy)
 
+## Burndown Chart
+
+### Sprint 1
+![BourdonChart](https://user-images.githubusercontent.com/78881056/133014316-44f04b6c-24fc-4a08-869c-204af37f2742.PNG)
+
+
 
