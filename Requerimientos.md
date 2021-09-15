@@ -7,3 +7,6 @@ Para ver el video de la reunion de planning poker ir a: [Video](https://uniandes
 
 ## Velocidad del equipo Sprint 1
 Para ver el cálculo de la velocidad del equipo ir a: [Excel](https://uniandes.sharepoint.com/:x:/s/DesarrolloAgil-G30/EZkA03yRubhHjfhyR5zKGGMBP7E6cO4r1c7JRhoe92G7vw?e=1liImc)
+
+## Velocidad del equipo Sprint 2
+Para ver el cálculo de la velocidad del equipo ir a: [Excel](https://uniandes.sharepoint.com/:x:/s/DesarrolloAgil-G30/EaHwthaoqGFBvnycd3X-fAcB73AGzP347tuxjZESVlIR4A?e=AumJuw)
