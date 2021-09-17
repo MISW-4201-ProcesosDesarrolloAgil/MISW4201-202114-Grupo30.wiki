@@ -1,6 +1,7 @@
 
 ## Backlog historias de usuario
-Para ver el backlog priorizado ir a: [Jira](https://procesos-agiles-test.atlassian.net/jira/software/projects/IG3/boards/21/backlog)
+Para ver el backlog priorizado ir a: [Jira](https://ionicequipo30.atlassian.net/jira/software/projects/IG3/boards/21)
+
 
 ## Planning Poker Sprint 1
 Para ver el video de la reunion de planning poker ir a: [Video](https://uniandes.sharepoint.com/:v:/s/DesarrolloAgil-G30/EZ_9UHCTCj1CmCE1igxVc6kBV85UvrBmXWhUcvHw3EMRJA?e=dbmwxq)
