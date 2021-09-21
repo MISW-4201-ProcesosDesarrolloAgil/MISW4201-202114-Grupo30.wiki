@@ -14,7 +14,8 @@
 ### Sprint 2
 
 [Daily meeting 1](https://youtu.be/4iOEdSIFdXk)
-[Daily meeting 2](https://youtu.be/4iOEdSIFdXk)
+
+[Daily meeting 2](#)
 
 ## Retrospectivas
 
