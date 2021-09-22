@@ -8,14 +8,14 @@
 
 [Daily meeting 3](https://youtu.be/nDsimoopMsI)
 
-[Daily meeting 4](https://youtu.be/7_BPdGtU_xA)
+[Daily meeting 4](https://youtu.be/hn3KynxXncI)
 
 
 ### Sprint 2
 
 [Daily meeting 1](https://youtu.be/4iOEdSIFdXk)
 
-[Daily meeting 2](#)
+[Daily meeting 2](https://youtu.be/7_BPdGtU_xA)
 
 ## Retrospectivas
 
