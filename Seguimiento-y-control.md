@@ -8,7 +8,7 @@
 
 [Daily meeting 3](https://youtu.be/nDsimoopMsI)
 
-[Daily meeting 4](https://youtu.be/hn3KynxXncI)
+[Daily meeting 4](https://youtu.be/7_BPdGtU_xA)
 
 
 ### Sprint 2
