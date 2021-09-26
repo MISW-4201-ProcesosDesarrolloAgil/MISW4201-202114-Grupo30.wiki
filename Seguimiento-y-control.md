@@ -49,3 +49,4 @@
 
 
 ### Sprint 2
+![burndownChart](https://user-images.githubusercontent.com/78881056/134821347-9554c76a-9b77-40c9-9a5f-5e04a38f1988.png)
