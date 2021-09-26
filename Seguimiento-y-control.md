@@ -27,11 +27,18 @@
 
 [Presentación retrospectiva](https://uniandes.sharepoint.com/:p:/r/sites/DesarrolloAgil-G30/_layouts/15/Doc.aspx?sourcedoc=%7B0C8B37C2-1FF0-4281-8708-F25FC057E3A0%7D&file=Retrospectiva%20sprint%201.pptx&action=edit&mobileredirect=true&wdhostclicktime=1631487728852)
 
+### Sprint 2
+
+[Retrospectiva](https://youtu.be/wO8Sfs_qoNQ)
+
 ## Demostración del producto
 
 ### Sprint 1
 
 [Presentación demostración del producto](https://uniandes.sharepoint.com/:p:/s/DesarrolloAgil-G30/Ee2UZMIu_01OvUU0_Pny9aoB4DtwVWpUvSDylRB0rK-q4w?e=isfzYy)
+
+### Sprint 2
+[Presentación demostración del producto](https://uniandes.sharepoint.com/:p:/r/sites/DesarrolloAgil-G30/Documentos%20compartidos/General/Proyecto/Sprint%202%20-%20Demostracion-de-producto.pptx?d=wc216cd9a04804548889eec72bc7a4e98&csf=1&web=1&e=DknksB)
 
 ## Burndown Chart
 
