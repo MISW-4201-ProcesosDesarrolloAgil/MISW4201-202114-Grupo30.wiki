@@ -31,6 +31,8 @@
 
 [Retrospectiva](https://youtu.be/wO8Sfs_qoNQ)
 
+[Presentación retrospectiva](https://uniandes.sharepoint.com/:p:/r/sites/DesarrolloAgil-G30/Documentos%20compartidos/General/Proyecto/Retrospectiva%20sprint%202.pptx?d=w63342b4a7a354d909969302ad24508a7&csf=1&web=1&e=W04kRw)
+
 ## Demostración del producto
 
 ### Sprint 1
@@ -46,4 +48,4 @@
 ![BourdonChart](https://user-images.githubusercontent.com/78881056/133014316-44f04b6c-24fc-4a08-869c-204af37f2742.PNG)
 
 
-
+### Sprint 2
