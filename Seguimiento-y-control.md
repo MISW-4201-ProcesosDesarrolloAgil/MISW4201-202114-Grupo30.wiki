@@ -46,6 +46,12 @@
 ### Sprint 2
 [Presentación demostración del producto](https://uniandes.sharepoint.com/:p:/r/sites/DesarrolloAgil-G30/Documentos%20compartidos/General/Proyecto/Sprint%202%20-%20Demostracion-de-producto.pptx?d=wc216cd9a04804548889eec72bc7a4e98&csf=1&web=1&e=DknksB)
 
+## Desarrollo
+
+### Refactoring
+
+[Presentación bad smells](https://uniandes.sharepoint.com/:p:/r/sites/DesarrolloAgil-G30/Documentos%20compartidos/General/Proyecto/Ejercicio%20Bad%20Smells%20sprint%202.pptx?d=w922fbccd22ac489da70998a4e6c5733d&csf=1&web=1&e=vnnQgU)
+
 ## Burndown Chart
 
 ### Sprint 1
@@ -54,3 +60,6 @@
 
 ### Sprint 2
 ![burndownChart](https://user-images.githubusercontent.com/78881056/134821347-9554c76a-9b77-40c9-9a5f-5e04a38f1988.png)
+
+
+
